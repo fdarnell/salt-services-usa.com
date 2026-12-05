@@ -244,8 +244,8 @@ HOME_BODY = f"""<section class="hero hero-3d">
     <div class="section-head">
       <h2>Where we work</h2>
       {SPRINKLE}
-      <p>Based in Kodak, serving businesses across East Tennessee: <a href="/service-areas/sevierville/">Sevierville</a>, <a href="/service-areas/knoxville/">Knoxville</a>, <a href="/service-areas/pigeon-forge/">Pigeon Forge</a>, <a href="/service-areas/gatlinburg/">Gatlinburg</a>, Maryville, Dandridge, and beyond. Websites and SEO clients come from anywhere. See all <a href="/service-areas/">service areas</a>.</p>
-      <p>Kodak puts us fifteen minutes from Sevierville's Parkway, about twenty-five from downtown Knoxville, and roughly the same from Dandridge's courthouse square — close enough to meet every client face to face, and far enough into the county to know what a small-town budget actually looks like.</p>
+      <p>Based in Kodak, serving businesses across East Tennessee: <a href="/service-areas/sevierville/">Sevierville</a>, <a href="/service-areas/knoxville/">Knoxville</a>, <a href="/service-areas/pigeon-forge/">Pigeon Forge</a>, <a href="/service-areas/gatlinburg/">Gatlinburg</a>, <a href="/service-areas/maryville/">Maryville</a>, <a href="/service-areas/dandridge/">Dandridge</a>, and beyond. Websites and SEO clients come from anywhere. See all <a href="/service-areas/">service areas</a>.</p>
+      <p>Kodak puts us fifteen minutes from Sevierville's Parkway, about twenty-five from downtown Knoxville, and roughly the same from <a href="/service-areas/dandridge/">Dandridge's courthouse square</a> — close enough to meet every client face to face, and far enough into the county to know what a small-town budget actually looks like.</p>
     </div>
   </div>
 </section>
@@ -569,7 +569,7 @@ SEO_BODY = f"""<section class="section">
     <p>SEO is how your business shows up when someone searches Google. AEO — answer engine optimization — is how you show up when someone asks ChatGPT or another AI assistant for a recommendation instead. Same goal, new referee. We do both at once, because the pages that win them are built the same way: specific, useful, and honest.</p>
 
     <h2>What is AEO, and why should you care?</h2>
-    <p>AEO means structuring your website so AI assistants cite <em>you</em> when someone asks "who's a good marketing agency near Sevierville?" AI engines don't rank ten blue links — they give one answer, drawn from pages that answer questions directly and specifically. Getting into that answer is the new version of ranking first, and most of your competitors haven't even heard the term yet. Being early is the advantage.</p>
+    <p>AEO means structuring your website so AI assistants cite <em>you</em> when someone asks "who's a good marketing agency near Sevierville?" AI engines don't rank ten blue links — they give one answer, drawn from pages that answer questions directly and specifically. Getting into that answer is the new version of ranking first, and most of your competitors haven't even heard the term yet. Being early is the advantage. For the longer version, read our plain-English guide: <a href="/guides/what-is-aeo/">what is AEO?</a></p>
 
     <h2>How does the monthly program work?</h2>
     <p>You get a written content plan up front — every page we intend to build, what search it targets, and when it ships. Then, every month:</p>
@@ -622,10 +622,20 @@ AREAS_BODY = f"""<section class="section">
         <p>A walking town at the park entrance: storefronts, wedding chapels, cabins in the hills, and the craft studios out on Glades Road.</p>
         <a class="card-link" href="/service-areas/gatlinburg/">Marketing in Gatlinburg &rsaquo;</a>
       </li>
+      <li class="card">{icon('map')}
+        <h3>Maryville</h3>
+        <p>Blount County's seat, joined at the hip to Alcoa, with the Cades Cove traffic rolling through on 321.</p>
+        <a class="card-link" href="/service-areas/maryville/">Marketing in Maryville &rsaquo;</a>
+      </li>
+      <li class="card">{icon('map')}
+        <h3>Dandridge</h3>
+        <p>A courthouse town behind a TVA levee, with Douglas Lake's marinas and campgrounds on the other side.</p>
+        <a class="card-link" href="/service-areas/dandridge/">Marketing in Dandridge &rsaquo;</a>
+      </li>
     </ul>
     <div class="prose" style="margin-top:2rem">
       <h2>Also serving</h2>
-      <p>Maryville, Dandridge, Seymour, Jefferson City, Newport, and the rest of East Tennessee. Dedicated pages for these towns are on the way as part of our own monthly content program — the same one we <a href="/services/seo-aeo/">sell to clients</a>, practiced on ourselves. Don't see your town? <a href="/contact/">We almost certainly still serve it.</a></p>
+      <p>Seymour, Jefferson City, Newport, and the rest of East Tennessee. Dedicated pages for these towns are on the way as part of our own monthly content program — the same one we <a href="/services/seo-aeo/">sell to clients</a>, practiced on ourselves. Don't see your town? <a href="/contact/">We almost certainly still serve it.</a></p>
     </div>
   </div>
 </section>
@@ -679,7 +689,7 @@ KNOX_FAQS = [
     ("How expensive are Google Ads in Knoxville?",
      "Meaningfully pricier than in the surrounding counties — legal, HVAC, and roofing clicks especially can run to painful numbers. That's not a reason to skip ads; it's a reason tracking matters more. When a click costs that much, knowing which keywords produce actual booked jobs is the whole game."),
     ("Do you work with businesses in Knoxville's suburbs?",
-     "All of them — Farragut, Powell, Halls, Karns, Hardin Valley, and out to Maryville and Oak Ridge. Suburb-level targeting is usually where we start anyway, because that's where the winnable searches are."),
+     "All of them — Farragut, Powell, Halls, Karns, Hardin Valley, and out to <a href=\"/service-areas/maryville/\">Maryville</a> and Oak Ridge. Suburb-level targeting is usually where we start anyway, because that's where the winnable searches are."),
 ]
 
 KNOX_BODY = f"""<section class="section">
@@ -823,7 +833,7 @@ SEO_COST_BODY = f"""<section class="section">
     <p><strong>"Pay for rankings."</strong> You pay only when a keyword hits page one. It sounds safe. In practice the provider picks keywords that are easy to rank and nobody searches, and you pay for trophies.</p>
 
     <h2>Why East Tennessee can cost less than a big metro</h2>
-    <p>Price follows competition. Winning "plumber Knoxville" means beating dozens of plumbers plus the national lead-gen sites, which takes a lot of pages and a long time. Winning "plumber Dandridge" might take a few strong pages and a well-kept Google profile. Most of the towns around here are in the second group, and that's good news for a local business. The exception is tourism around Pigeon Forge and Gatlinburg, where you're competing with booking giants and ticket sites on the broad searches. There, the affordable play is the narrower question those giants answer badly.</p>
+    <p>Price follows competition. Winning "plumber Knoxville" means beating dozens of plumbers plus the national lead-gen sites, which takes a lot of pages and a long time. Winning "plumber <a href="/service-areas/dandridge/">Dandridge</a>" might take a few strong pages and a well-kept Google profile. Most of the towns around here are in the second group, and that's good news for a local business. The exception is tourism around Pigeon Forge and Gatlinburg, where you're competing with booking giants and ticket sites on the broad searches. There, the affordable play is the narrower question those giants answer badly.</p>
 
     <h2>Red flags in an SEO proposal</h2>
     <p>Google publishes its own advice on hiring an SEO, and it says plainly that <a href="https://developers.google.com/search/docs/fundamentals/do-i-need-seo" rel="noopener">no one can guarantee a #1 ranking</a>. Walk away from:</p>
@@ -854,6 +864,146 @@ GUIDE_SEO_COST_LD = {
     "publisher": {"@id": "https://www.saltservicesusa.com/#business"},
     "datePublished": "2026-11-05",
     "mainEntityOfPage": "https://www.saltservicesusa.com/guides/seo-cost-east-tennessee/",
+}
+
+# ============================================================ MARYVILLE
+MARY_FAQS = [
+    ("Should my site say Maryville or Alcoa?",
+     "Both, if you serve both. Customers treat them as one place, but Google reads them as two city names, and someone searching \"alcoa tn electrician\" may never see a page that only says Maryville. Your Google Business Profile can only sit at one address, so the website is where you claim the rest of your area."),
+    ("Is Kodak too far away to work with a Blount County business?",
+     "No. It's a drive across Sevier County and into Blount, and we make it for first meetings and setup days. Most of the work after that happens on preview links and phone calls, so where we sit matters less than how fast we answer."),
+    ("Do you work with manufacturers and suppliers, not just shops?",
+     "Yes. A supplier's website has a different job: it has to answer a purchasing manager's questions about materials and turnaround before anyone picks up the phone. We built that kind of working site for <a href=\"/work/\">Colortec Powder Coating</a>, which serves industrial contractors as well as one-part customers."),
+    ("Can you help Townsend cabins and outfitters too?",
+     "Yes, Townsend is Blount County and a short drive past Maryville. The visitor there plans differently from a Gatlinburg visitor, slower and more outdoorsy, so the pages and the searches we'd chase are different too."),
+]
+
+MARY_BODY = f"""<section class="section">
+  <div class="wrap prose">
+    <h1>Marketing for <em>Maryville</em> and Blount County businesses</h1>
+    {SPRINKLE}
+    <p>Maryville is the Blount County seat, with 31,907 people at the 2020 census, and it runs into Alcoa so completely that most customers couldn't point to the city line. They shop in one, work in the other, and fly out of McGhee Tyson in Alcoa. For a local business that's mostly a good thing. It does create one search problem worth fixing early, and it's the first thing we'd look at on your site.</p>
+
+    <h2>Two city names, one set of customers</h2>
+    <p>Google treats Maryville and Alcoa as separate places. A homeowner in Alcoa typing "roof repair alcoa tn" gets results weighted toward Alcoa, even if your shop is two miles away on the Maryville side. Your Google Business Profile can only sit at one address. So your website has to do the rest: a clear page for each service, and plain mention of every place you actually drive to, from Alcoa out to Friendsville, Louisville, Rockford and Walland. Only the towns you'd really take a job in. Listing forty towns you never visit is how sites end up looking like spam.</p>
+
+    <h2>The Cades Cove traffic goes right through town</h2>
+    <p>Blount County has its own side of the Smokies. Visitors headed for Townsend and Cades Cove come out of the airport or off Pellissippi and drive US 321 through Maryville, and a lot of them stop for groceries, gas, a meal or gear on the way. These aren't Parkway visitors. They're campers and families tubing the Little River, and they search for things like "breakfast before cades cove" or "camping supplies maryville tn." A Maryville restaurant or outfitter with a page answering that exact question, and accurate hours on its Google profile, catches people the Gatlinburg crowd never reaches.</p>
+
+    <h2>Knoxville agencies are close. Specific beats close.</h2>
+    <p>Maryville owners have plenty of Knoxville agencies a short drive up Alcoa Highway, and some of them do good work. The thing to ask any of them, us included, is whether your pages will read like they were written about Blount County or about "the greater Knoxville area." Customers here notice the difference, and so do search engines. Your pages should talk about Blount County the way your customers do.</p>
+
+    <h2>What we'd set up first</h2>
+    <ul class="checklist">
+      {check_li("A Google Business Profile that's complete, with service areas covering both Maryville and Alcoa")}
+      {check_li("One page per service, written for the Blount County customer, not the whole metro")}
+      {check_li("<a href='/services/crm-implementation/'>CRM setup</a> with missed-call text-back, so a homeowner calling three contractors hears from you first")}
+      {check_li("Pages for the Townsend-bound visitor if you sell anything they'd stop for on 321")}
+    </ul>
+    <p>If you serve the Knoxville side too, our <a href="/service-areas/knoxville/">Knoxville page</a> explains how we handle a crowded metro. Out here the work is usually smaller and the wins come sooner.</p>
+  </div>
+</section>
+""" + faq_html(MARY_FAQS, "Maryville and Alcoa questions") + cta_band(
+    "Tell us which side of the city line you're on",
+    f"Send us your business and the parts of Blount County you serve. We'll show you which searches you're missing and what we'd fix first. Or call {PHONE}.")
+
+# ============================================================ DANDRIDGE
+DAN_FAQS = [
+    ("Does a Dandridge business even need SEO?",
+     "Usually less of it than a city business does. With a handful of competitors, a complete Google profile, steady reviews and a real page for each service is often enough to show up first. We'd tell you if that's all you need. Our guide to <a href=\"/guides/seo-cost-east-tennessee/\">what SEO costs in East Tennessee</a> explains why small towns tend to cost less."),
+    ("My business slows down when the lake drops. What should marketing do in winter?",
+     "Spend less, and use the quiet months to build. Winter is when we'd write the pages, clean up your Google profile and set up follow-up for past customers, so it's all working when people start planning lake trips again. Ad money is better saved for the weeks before the season than spread across the months nobody's searching."),
+    ("Will you meet with us in Dandridge?",
+     "Yes. Kodak is about twenty-five minutes from the courthouse square, and we'd rather see your shop, marina or office in person than start on a video call."),
+    ("Should I advertise to the people coming off I-40?",
+     "Only if you sell what a traveler needs in the next hour: food, fuel, a room, a tire. For those businesses a well-kept Google profile does most of the work, because people find you on a map, not through an ad. Everyone else is better off spending on the people who live in Jefferson County."),
+]
+
+DAN_BODY = f"""<section class="section">
+  <div class="wrap prose">
+    <h1>Marketing for <em>Dandridge</em> and Douglas Lake businesses</h1>
+    {SPRINKLE}
+    <p>Dandridge is a town of a little over 3,000 people that calls itself the second-oldest town in Tennessee. It was named for Martha Dandridge Washington, and its historic downtown sits behind a TVA levee, built when Douglas Dam went in, that keeps Douglas Lake out of downtown. That one picture explains most of the local economy: the Jefferson County seat on one side of the levee, a lake full of boats, campers and fishing tournaments on the other.</p>
+
+    <h2>A county seat with a lake attached</h2>
+    <p>The courthouse side runs year-round. Lawyers, title companies, insurance agents, contractors, salons and the shops on Main Street mostly serve people who live in Jefferson County, and their customers search like locals: "dandridge tn lawyer," "hair salon near me," or a business name they heard at church. The lake side runs on the calendar. Marinas, campgrounds, rentals and fishing guides are busy in summer, and TVA draws Douglas down hard in the fall and winter. Those two halves need different marketing, and plenty of Dandridge businesses have a foot in both.</p>
+
+    <h2>Four competitors, not fifty</h2>
+    <p>In Knoxville a plumber is up against dozens of other plumbers and the national lead sites. In Dandridge it might be three or four, and some of them don't have a website at all. So the plan is smaller and cheaper. A complete Google Business Profile with real photos, a steady stream of reviews, and one clear page per service will put a lot of Dandridge businesses at the top without any ads. Name the places you actually serve too: White Pine, Jefferson City, the lake communities. People there search "near me" and see whoever told Google where they work.</p>
+
+    <h2>Following up when you're out on the water</h2>
+    <p>Most businesses here are run by the owner, and the owner is busy doing the work: on a job site, under a boat, or guiding a client on the lake. A missed call on a Saturday in June is often a lost customer, because the caller just tries the next number. A <a href="/services/crm-implementation/">CRM with missed-call text-back</a> sends them a text back within seconds, saying you saw the call and will get back to them, and keeps every lead in one list you can work through that evening. For a one- or two-person business, that one setting can do more than a new ad campaign.</p>
+    <ul class="checklist">
+      {check_li("Google Business Profile cleanup, with hours that change when your season does")}
+      {check_li("Service pages for the Jefferson County customer, plus lake pages if you serve boaters and campers")}
+      {check_li("Missed-call text-back and a simple pipeline, set up in person")}
+      {check_li("Off-season review requests and past-customer follow-up, so spring starts busy")}
+    </ul>
+  </div>
+</section>
+""" + faq_html(DAN_FAQS, "Dandridge owners ask us") + cta_band(
+    "Twenty-five minutes from the courthouse square",
+    f"Tell us what you run in Dandridge or on the lake and when your busy season starts. We'll come back with a plan sized for a small town. Or call {PHONE}.")
+
+# ============================================================ GUIDE: WHAT IS AEO
+AEO_FAQS = [
+    ("Is AEO the same thing as GEO?",
+     "Close enough. GEO stands for generative engine optimization, and people use it for the same work: getting named and cited by AI tools. You'll also see \"AI SEO\" and \"LLM optimization.\" Different labels, same job."),
+    ("How long does AEO take to work?",
+     "It depends on how the AI tool gets its information. Tools that search the live web, like Google's AI Overviews, Perplexity and ChatGPT search, can pick up a new page once it's indexed, often within weeks. What a model knows without searching only changes when the model is retrained, which can take months, and you can't speed that up."),
+    ("Does a small local business really need AEO?",
+     "If customers ask AI tools for local recommendations, yes, and more of them do every month. The good news is that the local version is mostly work you should already be doing: a complete Google Business Profile, honest reviews, and a website that answers questions plainly."),
+    ("Should I block AI crawlers to protect my content?",
+     "For most local businesses, no. Blocking them means AI tools can't read your pages when someone asks about you. Google says blocking its Google-Extended token doesn't affect your regular search rankings, so that choice is available if you want it, but for a business that wants customers, being readable is the point."),
+]
+
+AEO_BODY = f"""<section class="section">
+  <div class="wrap prose">
+    <h1>What is <em>AEO</em>? A plain answer for local businesses</h1>
+    {SPRINKLE}
+    <p class="hero-note" style="color:inherit">By Franklin Darnell, Salt Services &middot; Kodak, TN &middot; December 2026</p>
+    <p>AEO, short for answer engine optimization, is the work of getting your business named, and your website cited, when someone asks an AI tool a question instead of scrolling through Google results. The answer engines are tools like ChatGPT, Perplexity, Claude, Gemini, Microsoft Copilot, and the AI Overviews at the top of many Google searches. When someone asks one of them "who does good gutter work near Sevierville?", it gives one answer with a few names in it. AEO is about being one of those names.</p>
+
+    <h2>How an AI tool decides who to mention</h2>
+    <p>When an answer engine gets a question it can't answer from memory, it runs a search, reads a handful of pages, and writes an answer from what it found, usually with links to its sources. That means two things matter. Your page has to be findable in the first place, which is ordinary SEO. And it has to say the answer clearly enough to quote. A page that says "We install gutter guards in Sevier and Jefferson counties, usually within two weeks of the estimate" gives the AI something to repeat. A page that says "quality solutions for all your exterior needs" gives it nothing.</p>
+    <p>For local questions, your Google Business Profile matters as much as your website. Google's own AI answers lean on the same business information that powers the map results: your category, your hours, your reviews and what reviewers say about you.</p>
+
+    <h2>AEO and SEO are mostly the same work</h2>
+    <p>Google says this outright. Its guide to <a href="https://developers.google.com/search/docs/appearance/ai-features" rel="noopener">AI features and your website</a> tells site owners that the same SEO basics apply to AI Overviews, and that there are no special extra steps for them. The difference is in how you measure the result. SEO is judged by rankings and clicks. AEO is judged by whether you get named, and a lot of the time nobody clicks at all: they read the answer and call the business it mentioned. So if someone offers you "AEO" as a secret, separate service with its own price tag, ask what they'd do differently from good SEO. Usually the honest answer is "not much."</p>
+
+    <h2>What actually helps</h2>
+    <ul class="checklist">
+      {check_li("Answer the question in the first sentence under every heading, then explain. AI tools quote first sentences.")}
+      {check_li("Keep your business name, phone, hours and service towns identical on your site, your Google profile and every directory")}
+      {check_li("Let AI crawlers in. Check your robots.txt; ours allows GPTBot, ClaudeBot, PerplexityBot and the rest by name")}
+      {check_li("Add schema markup (LocalBusiness, FAQ, Article) so machines can read who you are without guessing")}
+      {check_li("Set up Bing Webmaster Tools too, since Microsoft Copilot answers from Bing's index")}
+      {check_li("Ask every happy customer for a Google review, in their own words")}
+    </ul>
+
+    <h2>What doesn't, or isn't proven</h2>
+    <p>You'll hear about llms.txt, a short file that summarizes your site for AI tools. It's a proposed format from 2024, not an official standard, and no one can show you it moves results. We publish <a href="/llms.txt">one on our own site</a> anyway because it takes ten minutes. Beyond that, skip anything that looks like a shortcut. Fake reviews, paid "mentions" on low-quality sites, and hundreds of AI-written pages with town names swapped all fall under Google's spam policies, and the AI tools that search the web inherit Google's and Bing's view of which sites to trust.</p>
+
+    <h2>How to check whether AI tools mention you</h2>
+    <p>Write down five or six questions a customer would really ask, with your town in them. "Who's a good roofer in Maryville?" "Where can I get my boat serviced near Dandridge?" Ask each one in a fresh chat in ChatGPT, Perplexity, Gemini and Claude, and note two things: were you named, and was your website linked as a source. Answers change from one chat to the next, so one check tells you little. Do it once a month and watch the trend. That's the same checklist we put in our own clients' monthly reports.</p>
+
+    <h2>Where Salt Services comes in</h2>
+    <p>Our <a href="/services/seo-aeo/">SEO and AEO program</a> builds three new pages a month, each one written to answer a real question plainly, with schema markup and AI-crawler files updated every release. This guide is one of those pages, built for our own site. And when an AI tool does send someone your way, the next job is answering them fast. That's where a <a href="/services/crm-implementation/">CRM</a> and <a href="/services/ai-implementation/">AI that replies in seconds</a> come in, because a caller who gets voicemail asks the AI for the next name.</p>
+  </div>
+</section>
+""" + faq_html(AEO_FAQS, "AEO questions") + cta_band(
+    "Find out what AI tools say about you",
+    f"Tell us your business and your towns. We'll ask the AI tools your customers use and show you where you stand. Or call {PHONE}.")
+
+GUIDE_AEO_LD = {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "What is AEO? A plain answer for local businesses",
+    "description": "What answer engine optimization means, how AI tools pick which businesses to mention, and what a local business can do about it.",
+    "author": {"@type": "Person", "name": "Franklin Darnell", "worksFor": {"@id": "https://www.saltservicesusa.com/#business"}},
+    "publisher": {"@id": "https://www.saltservicesusa.com/#business"},
+    "datePublished": "2026-12-05",
+    "mainEntityOfPage": "https://www.saltservicesusa.com/guides/what-is-aeo/",
 }
 
 # ============================================================ CORALINE
@@ -1539,6 +1689,36 @@ PAGES = [
         "crumbs": [["Home", "/"], ["SEO cost guide", "/guides/seo-cost-east-tennessee/"]],
         "jsonld": [GUIDE_SEO_COST_LD, faq_ld(SEO_COST_FAQS)],
         "body": SEO_COST_BODY,
+    },
+    {
+        "path": "/service-areas/maryville/", "nav": "areas",
+        "title": "Marketing Agency for Maryville, TN | Salt Services",
+        "desc": "Marketing for Maryville and Alcoa businesses: local search that covers both towns, the Cades Cove traffic on 321, and fast CRM follow-up.",
+        "crumbs": [["Home", "/"], ["Service areas", "/service-areas/"], ["Maryville", "/service-areas/maryville/"]],
+        "jsonld": [service_ld("Marketing services in Maryville, TN",
+                              "Marketing for Maryville and Blount County businesses: Google Business Profile and service pages covering Maryville and Alcoa, visitor pages for Townsend-bound traffic, and CRM follow-up.",
+                              "/service-areas/maryville/", areas=["Maryville"]),
+                   faq_ld(MARY_FAQS)],
+        "body": MARY_BODY,
+    },
+    {
+        "path": "/service-areas/dandridge/", "nav": "areas",
+        "title": "Marketing Agency for Dandridge, TN | Salt Services",
+        "desc": "Marketing for Dandridge and Douglas Lake businesses: a small-town plan built on your Google profile, reviews and missed-call text-back.",
+        "crumbs": [["Home", "/"], ["Service areas", "/service-areas/"], ["Dandridge", "/service-areas/dandridge/"]],
+        "jsonld": [service_ld("Marketing services in Dandridge, TN",
+                              "Marketing for Dandridge and Douglas Lake businesses: Google Business Profile and review work, service pages for Jefferson County customers, seasonal lake marketing, and missed-call text-back.",
+                              "/service-areas/dandridge/", areas=["Dandridge"]),
+                   faq_ld(DAN_FAQS)],
+        "body": DAN_BODY,
+    },
+    {
+        "path": "/guides/what-is-aeo/", "nav": "",
+        "title": "What Is AEO (Answer Engine Optimization)? | Salt Services",
+        "desc": "AEO means getting your business named when people ask ChatGPT, Perplexity or Google's AI. How AI tools pick who to mention, and what helps.",
+        "crumbs": [["Home", "/"], ["What is AEO?", "/guides/what-is-aeo/"]],
+        "jsonld": [GUIDE_AEO_LD, faq_ld(AEO_FAQS)],
+        "body": AEO_BODY,
     },
     {
         "path": "/coraline/", "nav": "",

@@ -16,12 +16,12 @@ Ongoing SEO/AEO program: **3 new pages per month**, each genuinely unique (no sw
 | 10 | Knoxville | /service-areas/knoxville/ | digital marketing knoxville | city | Initial build | Live |
 | 11 | About | /about/ | (trust page) | core | Initial build | Live |
 | 12 | Contact | /contact/ | (conversion page) | core | Initial build | Live |
-| 13 | Pigeon Forge | /service-areas/pigeon-forge/ | marketing agency pigeon forge tn | city | Month 1 | In review (PR) |
-| 14 | Gatlinburg | /service-areas/gatlinburg/ | marketing agency gatlinburg tn | city | Month 1 | In review (PR) |
-| 15 | Guide: What does SEO cost in East Tennessee? | /guides/seo-cost-east-tennessee/ | how much does seo cost | auxiliary | Month 1 | In review (PR) |
-| 16 | Maryville | /service-areas/maryville/ | marketing agency maryville tn | city | Month 2 | Planned |
-| 17 | Dandridge | /service-areas/dandridge/ | marketing agency dandridge tn | city | Month 2 | Planned |
-| 18 | Guide: What is AEO? | /guides/what-is-aeo/ | what is answer engine optimization | auxiliary | Month 2 | Planned |
+| 13 | Pigeon Forge | /service-areas/pigeon-forge/ | marketing agency pigeon forge tn | city | Month 1 | Live |
+| 14 | Gatlinburg | /service-areas/gatlinburg/ | marketing agency gatlinburg tn | city | Month 1 | Live |
+| 15 | Guide: What does SEO cost in East Tennessee? | /guides/seo-cost-east-tennessee/ | how much does seo cost | auxiliary | Month 1 | Live |
+| 16 | Maryville | /service-areas/maryville/ | marketing agency maryville tn | city | Month 2 | In review (PR) |
+| 17 | Dandridge | /service-areas/dandridge/ | marketing agency dandridge tn | city | Month 2 | In review (PR) |
+| 18 | Guide: What is AEO? | /guides/what-is-aeo/ | what is answer engine optimization | auxiliary | Month 2 | In review (PR) |
 | 19 | Seymour | /service-areas/seymour/ | marketing agency seymour tn | city | Month 3 | Planned |
 | 20 | Guide: Do Google Ads work for small businesses? | /guides/do-google-ads-work-small-business/ | do google ads work for small business | auxiliary | Month 3 | Planned |
 | 21 | Guide: Does my small business need a CRM? | /guides/does-my-business-need-a-crm/ | does my small business need a crm | auxiliary | Month 3 | Planned |
